@@ -1,0 +1,11 @@
+{
+  "node": "old_constellation25-mono_1778044177",
+  "repo": "Constellation25/old_constellation25-mono_1778044177",
+  "docker": "Dockerfile",
+  "vercel": "vercel.json",
+  "notebook": "notebooks/old_constellation25-mono_1778044177_aios.ipynb",
+  "canvas": "canvas.html",
+  "sponsorship": "sponsorship.html",
+  "files": 162,
+  "ts": "2026-12-16T12:58:17Z"
+}
